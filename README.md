@@ -1,30 +1,43 @@
 # LOCURA EN LA CIUDAD — Atari 2600
 
-**V1.0 · Tony C. Ware**
+**Tony C. Ware · V1.0**
 
-Una ciudad en llamas, un gato llamado Michi atrapado en una azotea y cuatro pruebas en un único cartucho para Atari 2600.
+![Carátula oficial](caratula/Locura_en_la_Ciudad.png)
 
-## Cuatro fases
+¡Rescata a Michi y sobrevive al apocalipsis!
 
-1. **Carretera:** cruza el tráfico a contracorriente.
-2. **Edificio:** asciende diez plantas y rescata a Michi.
-3. **Grúas:** corre, salta y esquiva ganchos y rayos hasta el helicóptero.
-4. **Gran Dragón:** pilota el helicóptero, derrota a la bandada y al dragón.
+Una ciudad en llamas, un gato atrapado y cuatro desafíos arcade en un cartucho de 8 KB (F8, NTSC).
 
-**Plataforma:** Atari 2600 · **Vídeo:** NTSC · **Cartucho:** 8 KiB F8 · **Jugadores:** 1 · **Modos:** Normal y Apocalipsis.
+1. Cruza la carretera.
+2. Escala el edificio en llamas y rescata a Michi.
+3. Corre y salta entre las grúas.
+4. Pilota el helicóptero y derrota al Gran Dragón.
 
-## Cómo jugar
+## Descargas
 
-Conecta un joystick al puerto izquierdo, carga `LOCURA_EN_LA_CIUDAD_v1.0.bin` en Stella y pulsa FIRE para comenzar. SELECT cambia la dificultad; RESET reinicia. El botón FIRE permite correr, saltar o disparar según la fase.
+[Edición completa V1.0](https://github.com/OnRail76/Locura_en_la_Ciudad_2600/releases/tag/v1.0) · [ROM](juego/LOCURA_EN_LA_CIUDAD_v1.0.bin)
 
-## Material de la edición 1.0
+## Capturas
 
-El paquete de distribución contiene la ROM, los fuentes DASM, herramientas de prueba, capturas de Stella, la carátula, el GDD original, el atlas ilustrado, las instrucciones y la guía del banco Atari 2600.
+| Carretera | Edificio |
+|---|---|
+| ![](capturas/tramo2.png) | ![](capturas/edificio.png) |
+| **Grúas** | **Gran Dragón** |
+| ![](capturas/gruas_salto.png) | ![](capturas/dragon.png) |
+
+## Documentación y desarrollo
+
+- [Instrucciones](documentos/Instrucciones.pdf)
+- [Atlas ilustrado](documentos/Atlas_ilustrado.pdf)
+- [GDD original](documentos/GDD_original.pdf)
+- [Guía del banco](documentos/Guia_del_banco.pdf)
+- [Banco de trabajo](banco_2600.zip)
+- [Código fuente](fuentes/)
+
+Un jugador. Joystick izquierdo. FIRE para empezar; SELECT para cambiar entre Normal y Apocalipsis; RESET para reiniciar. Compatible con Stella en modo NTSC.
 
 ## Construcción
 
-En el directorio de fuentes, ejecuta `./build.sh` con `dasm` instalado. Conserva el juego original y verifica que el resultado coincide byte a byte con la ROM distribuida.
+Consulta [las notas de los fuentes](fuentes/LEEME.txt) y el script `fuentes/build.sh`.
 
-## Crédito
-
-Juego y concepto: **Tony C. Ware**.
+**Tony C. Ware**

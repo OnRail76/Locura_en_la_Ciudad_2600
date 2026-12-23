@@ -1,0 +1,11 @@
+LOCURA EN LA CIUDAD  v1.0  -  Atari 2600, NTSC, 8 KB
+Tony C. Ware, 2026
+
+  juego/           LOCURA_EN_LA_CIUDAD_v1.0.bin  (abrir con Stella)
+  documentos/      Instrucciones, Atlas ilustrado, Guia del banco y GDD original
+  caratula/        La caratula
+  capturas/        Pantallas del juego
+  fuentes/         Ensamblador, generadores y pruebas (ver su LEEME)
+  banco_2600.zip   Banco de trabajo actualizado, con LEGION y LOCURA como ejemplos
+
+FIRE empieza. SELECT cambia entre Normal y Apocalipsis. RESET, partida nueva.
